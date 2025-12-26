@@ -1,0 +1,174 @@
+(pcb C:\Users\alber\Documents\Analog Mini Project\RELAY MODULE\RELAY\freerouting.dsn
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "7.0.7")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  96520 -90170  35560 -90170  35560 -50800  96520 -50800
+            96520 -90170)
+    )
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200.1)
+      (clearance 200.1 (type default_smd))
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "TYPE T RELAY:RELAY TYPE T"
+      (place K1 70685.000000 -79900.000000 front 0.000000 (PN "1-1721150-0"))
+    )
+    (component "screw Terminal:TE_282837-2"
+      (place J3 90170.000000 -69850.000000 front 90.000000 (PN "1776275-2"))
+    )
+    (component "screw term 3:TE_282841-3"
+      (place J2 43180.000000 -60960.000000 front -90.000000 (PN "282841-3"))
+      (place J1 43180.000000 -80010.000000 front -90.000000 (PN "282841-3"))
+    )
+  )
+  (library
+    (image "TYPE T RELAY:RELAY TYPE T"
+      (outline (path signal 100  -21000 22150  14250 22150  14250 -2050  -21000 -2050))
+      (pin Rect[A]Pad_1524x1524_um 1 8550 6604)
+      (pin Round[A]Pad_1524_um 2 -4325 20450)
+      (pin Round[A]Pad_1524_um 3 8550 16750)
+      (pin Round[A]Pad_1524_um 4 -13963 3112)
+      (pin Round[A]Pad_1524_um 5 -6363 3112)
+    )
+    (image "screw Terminal:TE_282837-2"
+      (outline (path signal 127  -5080 4100  5080 4100))
+      (outline (path signal 127  5080 4100  5080 -3100))
+      (outline (path signal 127  5080 -3100  5080 -4100))
+      (outline (path signal 127  5080 -4100  -5080 -4100))
+      (outline (path signal 127  -5080 -4100  -5080 -3100))
+      (outline (path signal 127  -5080 -3100  -5080 4100))
+      (outline (path signal 50  -5330 4350  5330 4350))
+      (outline (path signal 50  5330 4350  5330 -4350))
+      (outline (path signal 50  5330 -4350  -5330 -4350))
+      (outline (path signal 50  -5330 -4350  -5330 4350))
+      (outline (path signal 127  -5080 4100  5080 4100))
+      (outline (path signal 127  5080 4100  5080 -4100))
+      (outline (path signal 127  5080 -4100  -5080 -4100))
+      (outline (path signal 127  -5080 -4100  -5080 4100))
+      (outline (path signal 200  -2440 -1270  -2455.88 -1324.06  -2498.46 -1360.96  -2554.23 -1368.98
+            -2605.49 -1345.58  -2635.95 -1298.17  -2635.95 -1241.83  -2605.49 -1194.42
+            -2554.23 -1171.02  -2498.46 -1179.04  -2455.88 -1215.94  -2440 -1270))
+      (outline (path signal 127  -5080 -3100  5080 -3100))
+      (pin Rect[A]Pad_1650x1650_um 1 -2540 0)
+      (pin Round[A]Pad_1650_um 2 2540 0)
+    )
+    (image "screw term 3:TE_282841-3"
+      (outline (path signal 127  -7620 4500  -7620 -4500))
+      (outline (path signal 127  -7620 -4500  7620 -4500))
+      (outline (path signal 127  7620 -4500  7620 4500))
+      (outline (path signal 127  7620 4500  -7620 4500))
+      (outline (path signal 127  -7620 4500  -7620 -4500))
+      (outline (path signal 127  -7620 -4500  7620 -4500))
+      (outline (path signal 127  7620 -4500  7620 4500))
+      (outline (path signal 127  7620 4500  -7620 4500))
+      (outline (path signal 400  -8080 0  -8097.29 -81.347  -8146.17 -148.629  -8218.2 -190.211
+            -8300.91 -198.904  -8380 -173.205  -8441.8 -117.557  -8475.63 -41.582
+            -8475.63 41.582  -8441.8 117.557  -8380 173.205  -8300.91 198.904
+            -8218.2 190.211  -8146.17 148.629  -8097.29 81.347  -8080 0))
+      (outline (path signal 50  -7870 4750  7870 4750))
+      (outline (path signal 50  7870 4750  7870 -4750))
+      (outline (path signal 50  7870 -4750  -7870 -4750))
+      (outline (path signal 50  -7870 -4750  -7870 4750))
+      (pin Rect[A]Pad_2100x2100_um 1 -5080 0)
+      (pin Round[A]Pad_2100_um 2 0 0)
+      (pin Round[A]Pad_2100_um 3 5080 0)
+    )
+    (padstack Round[A]Pad_1524_um
+      (shape (circle F.Cu 1524))
+      (shape (circle B.Cu 1524))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1650_um
+      (shape (circle F.Cu 1650))
+      (shape (circle B.Cu 1650))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2100_um
+      (shape (circle F.Cu 2100))
+      (shape (circle B.Cu 2100))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_2100x2100_um
+      (shape (rect F.Cu -1050 -1050 1050 1050))
+      (shape (rect B.Cu -1050 -1050 1050 1050))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1524x1524_um
+      (shape (rect F.Cu -762 -762 762 762))
+      (shape (rect B.Cu -762 -762 762 762))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1650x1650_um
+      (shape (rect F.Cu -825 -825 825 825))
+      (shape (rect B.Cu -825 -825 825 825))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net "Net-(J1-Pad1)"
+      (pins J2-3 J1-1)
+    )
+    (net "unconnected-(J1-Pad2)"
+      (pins J1-2)
+    )
+    (net "Net-(J1-Pad3)"
+      (pins K1-5 J1-3)
+    )
+    (net "Net-(J2-Pad1)"
+      (pins K1-2 J2-1)
+    )
+    (net "unconnected-(J2-Pad2)"
+      (pins J2-2)
+    )
+    (net "Net-(J3-P1)"
+      (pins K1-1 J3-1)
+    )
+    (net "Net-(J3-P2)"
+      (pins K1-3 J3-2)
+    )
+    (net "unconnected-(K1-Pad4)"
+      (pins K1-4)
+    )
+    (class kicad_default "" "Net-(J1-Pad1)" "Net-(J1-Pad3)" "Net-(J2-Pad1)"
+      "Net-(J3-P1)" "Net-(J3-P2)" "unconnected-(J1-Pad2)" "unconnected-(J2-Pad2)"
+      "unconnected-(K1-Pad4)"
+      (circuit
+        (use_via Via[0-1]_800:400_um)
+      )
+      (rule
+        (width 250)
+        (clearance 200.1)
+      )
+    )
+  )
+  (wiring
+  )
+)
